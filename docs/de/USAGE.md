@@ -205,7 +205,7 @@ Präsentiere Fälle, in denen die Definition der Nutzenden scheitert:
 
 ```
 Nutzer: «Mut ist Ausdauer»
-Claude: «Ist törichte Ausdauer Mut? Wenn jemand in einer schädlichen Sache ausharrt, ist das mutig?»
+Claude: «Ist es mutig, an einer schädlichen Handlung festzuhalten?»
 ```
 
 ### Konsequenz-Analyse

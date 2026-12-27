@@ -5,6 +5,11 @@ Alle bemerkenswerten Änderungen an diesem Projekt werden in dieser Datei dokume
 Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.0.0/),
 und dieses Projekt folgt [Semantic Versioning](https://semver.org/lang/de/).
 
+## [Unveröffentlicht]
+
+### Korrigiert
+- Vier Tutorbeispiele stellen pro Gesprächszug eine Frage. Im Beispiel zur Belegprüfung wartet der Tutor die Antwort ab, bevor er nach Gegenbelegen fragt. Das Beispiel zu Mut und Ausdauer in der Gebrauchsanleitung folgt derselben Regel.
+
 ## [1.1.0] - 2025-02-18
 
 ### Hinzugefügt
