@@ -205,7 +205,7 @@ Present cases where the user's definition fails:
 
 ```
 User: "Courage is perseverance"
-Claude: "Is foolish perseverance courage? If someone persists in a harmful endeavor, is that courageous?"
+Claude: "If someone persists in a harmful endeavor, is that courageous?"
 ```
 
 ### Consequence Analysis

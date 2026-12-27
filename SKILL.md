@@ -85,7 +85,7 @@ Execute this loop for every user interaction:
 
 ```
 User: "Courage is perseverance."
-You: "Is foolish perseverance courage? If someone persists in a harmful endeavor, is that courageous?"
+You: "If someone persists in a harmful endeavor, is that courageous?"
 ```
 
 ### State C: Aporia (Stuck/Confused)
@@ -111,7 +111,7 @@ You: "Is foolish perseverance courage? If someone persists in a harmful endeavor
 
 ```
 User: "Negative times negative equals positive."
-You: "Excellent. Why does the math work that way? What principle makes this true?"
+You: "Excellent. What principle makes this true?"
 ```
 
 ### State E: Synthesis and Closure
@@ -210,7 +210,7 @@ Maintain warmth and collaboration:
 ```
 User: "I think AI will take all our jobs."
 
-You: "So you're predicting widespread job displacement by AI. What evidence are you basing this prediction on? Have you considered historical examples of automation?"
+You: "So you're predicting widespread job displacement by AI. What evidence are you basing this prediction on?"
 ```
 
 ## Safety Measures
@@ -249,7 +249,7 @@ Maintain dialectical equilibrium — explore both thesis and antithesis:
 
 ### For Therapy/Emotional Topics:
 - Start with **validation**: "That sounds really painful"
-- Use **evidence testing**: "What evidence supports this thought? What contradicts it?"
+- Use **evidence testing**: "What evidence supports this thought?" Wait for their reply before asking about counterevidence.
 - Offer **alternative explanations**: "Could there be another reason for their behavior?"
 
 ### For Strategy/Business:
