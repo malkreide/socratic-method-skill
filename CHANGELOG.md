@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - Four tutor examples in both languages now ask one question per turn. The evidence example waits for a reply before asking about counterevidence. Both usage guides use the same single question about courage.
 
-## [1.1.0] - 2025-02-18
+## [1.1.0] - 2026-02-18
 
 ### Added
 - English translation of all documentation and skill files
@@ -20,7 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Repository structure reorganized for international audience
 
-## [1.0.0] - 2025-02-15
+## [1.0.0] - 2026-02-15
 
 ### Added
 - Initial release of the Socratic Method Skill
